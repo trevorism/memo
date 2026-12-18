@@ -1,3 +1,7 @@
+# 0.8.1
+
+Send the internal token when asking auth to reset a password, ahead of auth requiring one.
+
 # 0.8.0
 
 Move the session, refresh and logout onto the shared auth libraries, keeping the
