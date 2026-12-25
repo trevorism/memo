@@ -3,6 +3,7 @@ package com.trevorism.controller
 import com.trevorism.AppVersion
 import com.trevorism.http.async.AsyncHttpClient
 import com.trevorism.http.async.AsyncJsonHttpClient
+import groovy.transform.TypeChecked
 import io.micronaut.http.HttpResponse
 import io.micronaut.http.MediaType
 import io.micronaut.http.annotation.Controller
@@ -16,6 +17,7 @@ import org.apache.hc.core5.concurrent.FutureCallback
 import org.slf4j.Logger
 import org.slf4j.LoggerFactory
 
+@TypeChecked
 @Controller("/api")
 class RootController {
 

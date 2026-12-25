@@ -4,6 +4,7 @@ import com.google.gson.Gson
 import com.google.gson.GsonBuilder
 import com.trevorism.model.Oauth2Response
 import com.trevorism.model.Oauth2Tokens
+import groovy.transform.TypeChecked
 import io.micronaut.http.HttpResponse
 import io.micronaut.http.cookie.Cookie
 import io.micronaut.http.netty.cookies.NettyCookie
@@ -15,6 +16,7 @@ import org.apache.hc.client5.http.impl.classic.HttpClients
 import org.apache.hc.core5.http.NameValuePair
 import org.apache.hc.core5.http.message.BasicNameValuePair
 
+@TypeChecked
 class Oauth2Utils {
 
     static final Gson gson = new GsonBuilder().disableHtmlEscaping().setDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'").create()
