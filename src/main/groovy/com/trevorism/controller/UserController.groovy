@@ -2,6 +2,7 @@ package com.trevorism.controller
 
 import com.trevorism.model.RegistrationRequest
 import com.trevorism.service.RegistrationService
+import groovy.transform.TypeChecked
 import io.micronaut.http.MediaType
 import io.micronaut.http.annotation.Body
 import io.micronaut.http.annotation.Controller
@@ -13,6 +14,7 @@ import org.apache.hc.client5.http.HttpResponseException
 import org.slf4j.Logger
 import org.slf4j.LoggerFactory
 
+@TypeChecked
 @Controller("/api/user")
 class UserController {
 
